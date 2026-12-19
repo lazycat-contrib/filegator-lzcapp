@@ -9,8 +9,8 @@ application:
       backend: http://filegator.cloud.lzaycat.app.filegator.lzcapp:8080/
 services:
   filegator:
-    # upstream: filegator/filegator:v8.1.4
-    image: registry.lazycat.cloud/czyt/filegator/filegator:daf2e10fb73a50d2
+    # upstream: filegator/filegator:v8.1.7
+    image: registry.lazycat.cloud/czyt/filegator/filegator:b57743a9f99716a2
     binds:
       - /lzcapp/var/repository:/var/www/filegator/repository
       - /lzcapp/var/private:/var/www/filegator/private
